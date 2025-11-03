@@ -1,0 +1,45 @@
+# Fichiers compilés Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Fichiers de build
+bin/
+build/
+target/
+dist/
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+
+
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Fichiers de base de données (selon votre besoin)
+src/db/
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.cache
+
+# Configuration locale (optionnel)
+config/local.properties
